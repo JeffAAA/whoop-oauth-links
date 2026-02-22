@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WHOOP OAuth Callback</title>
+  <style>body{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif;max-width:860px;margin:40px auto;padding:0 16px;line-height:1.65}textarea{width:100%;min-height:120px}</style>
+</head>
+<body>
+  <h1>WHOOP OAuth Callback Received</h1>
+  <p>If you see this page, WHOOP redirected successfully.</p>
+  <p>This page is a temporary callback endpoint for app setup.</p>
+
+  <h2>Query string</h2>
+  <textarea id="q" readonly></textarea>
+
+  <script>
+    document.getElementById('q').value = window.location.search || '(empty)';
+  </script>
+</body>
+</html>
